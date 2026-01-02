@@ -1,0 +1,27 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- Environment Variables (CRITICAL) ---
+.env
+
+# --- Local Data & Workspace ---
+workspace/
+chroma_db/
+data.pdf
+*.pdf
+*.md
+
+# --- Node/Frontend ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# --- IDEs ---
+.vscode/
+.idea/
+.DS_Store
